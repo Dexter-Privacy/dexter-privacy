@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dexter privacy policy</title>
+<style>
+  body{font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:#111;background:#fff;margin:0}
+  main{max-width:720px;margin:0 auto;padding:48px 20px 80px}
+  h1{font-size:30px;margin:0 0 6px}
+  h2{font-size:19px;margin:34px 0 8px}
+  p,li{margin:8px 0}
+  ul{padding-left:22px}
+  a{color:#111}
+  .lead{font-size:18px}
+  .meta{color:#444;border-top:1px solid #ddd;border-bottom:1px solid #ddd;padding:10px 0;margin:18px 0}
+</style>
+</head>
+<body>
+<main>
+<h1>Dexter privacy policy</h1>
+<p class="lead">Dexter keeps everything it saves on your own computer, encrypted with your passphrase, and sends nothing to the developer or any third party.</p>
+<p class="meta"><strong>Last updated:</strong> 14/12/2026. <strong>Developer:</strong> Adam Norton. <strong>Contact:</strong> <a href="mailto:dexterprivacy.app@gmail.com">dexterprivacy.app@gmail.com</a>.</p>
+
+<h2>What Dexter is</h2>
+<p>Dexter is a browser extension that saves copies of privacy policies and terms and conditions from websites you choose, checks them again later, and shows you what changed. It can also notice subscriptions you sign up to and record their price and renewal date.</p>
+
+<h2>What Dexter stores</h2>
+<ul>
+<li>The text of the policy and terms pages you track, and every later version.</li>
+<li>Your notes on changes, your reviews and consent records.</li>
+<li>Subscriptions you confirm, with price, billing cycle and renewal date.</li>
+<li>The list of sites you have tracked, ignored or told Dexter never to track.</li>
+</ul>
+<p>This record is encrypted on your device using a key derived from your passphrase (PBKDF2-SHA256, 600,000 iterations, AES-256-GCM). Your settings, such as notification and auto-lock choices, are stored unencrypted because they are not sensitive. The unlocked key is held in the browser's session storage and is cleared when you lock Dexter, when it auto-locks, or when the browser closes.</p>
+
+<h2>What Dexter does not do</h2>
+<ul>
+<li>It does not send your record, your browsing history or your passphrase to the developer or anyone else.</li>
+<li>It has no account, no server and no analytics, and it does not use advertising or tracking.</li>
+<li>It does not sell or share your data.</li>
+<li>It does not read the content of pages you have not asked it to track.</li>
+</ul>
+
+<h2>Network requests Dexter makes</h2>
+<p>Dexter requests the policy and terms pages of the sites you track, directly from those sites, without cookies or sign-in details. Those sites can see the request, as they would for any visit. Dexter also asks your browser for a site's icon through Chrome's own favicon service.</p>
+
+<h2>Pages Dexter reads</h2>
+<ul>
+<li><strong>A site you add:</strong> Dexter reads that site's policy and terms pages.</li>
+<li><strong>Auto-track (off until you turn it on):</strong> if you switch it on and grant the permission, Dexter looks for the policy link on sites you visit and starts tracking them. It stays on that site's own domain, skips private browsing windows, and you can stop or block any site at any time.</li>
+<li><strong>Subscription alerts (you can turn them off):</strong> on sites you already track, when a page looks like a sign-up or order confirmation, Dexter reads the page text on your device to suggest a subscription entry. You confirm it before anything is saved. Dexter removes lines that look like personal details, such as delivery addresses and postcodes, before saving anything.</li>
+</ul>
+
+<h2>Permissions</h2>
+<p>Each permission and why Dexter needs it is listed in the permissions section of the store listing. Dexter asks for access to all sites only if you choose to allow it, and you can revoke it from Dexter's sidebar at any time.</p>
+
+<h2>Your controls</h2>
+<ul>
+<li><strong>Export:</strong> save an encrypted backup (readable only with your passphrase) or a readable copy. The readable copy is not encrypted, so keep it somewhere safe.</li>
+<li><strong>Delete:</strong> use "Erase the record" on Dexter's unlock screen, or remove the extension. Both delete the record from your device.</li>
+<li><strong>Forgotten passphrase:</strong> nobody, including the developer, can recover it. Without it the record cannot be opened.</li>
+</ul>
+
+<h2>Limits you should know about</h2>
+<p>Dexter's record is tamper-evident on your device: each saved version is chained to the one before. That helps you notice changes, but it is not proof to a third party, because someone holding your passphrase could rebuild it. Dexter's summaries of what a change means are automated and are not legal advice.</p>
+
+<h2>Children</h2>
+<p>Dexter is not directed at children under 13 and does not knowingly collect any data from anyone.</p>
+
+<h2>Changes to this policy</h2>
+<p>If this policy changes, the new version will be published with the extension's store listing and the date above will be updated.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy: <a href="mailto:dexterprivacy.app@gmail.com">dexterprivacy.app@gmail.com</a>.</p>
+</main>
+</body>
+</html>
